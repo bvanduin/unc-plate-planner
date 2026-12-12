@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "source": "Carolina Dining Services (dining.unc.edu)",
   "halls": {
     "lenoir": {
@@ -49,17 +49,17 @@
           },
           {
             "id": "lenoir_breakfast_4",
-            "name": "Hash Brown Potatoes",
+            "name": "French Toast",
             "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
             "group": "grain",
             "swap": ""
           },
           {
             "id": "lenoir_breakfast_5",
-            "name": "Impossible\u2122 Sausage Patty",
+            "name": "Pork Sausage Links",
             "station": "Dining Station",
             "grams": 85,
             "factor": 9.83,
@@ -69,6 +69,26 @@
           },
           {
             "id": "lenoir_breakfast_6",
+            "name": "Impossible\u2122 Sausage Patty",
+            "station": "Dining Station",
+            "grams": 85,
+            "factor": 9.83,
+            "category": "Pork (pig meat)",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "lenoir_breakfast_7",
+            "name": "Crispy Tater Tots",
+            "station": "Dining Station",
+            "grams": 120,
+            "factor": 0.55,
+            "category": "Potatoes",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_breakfast_8",
             "name": "Scrambled Eggs",
             "station": "Dining Station",
             "grams": 100,
@@ -78,67 +98,7 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_breakfast_7",
-            "name": "Bacon",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_breakfast_8",
-            "name": "Vegan Blueberry Muffins",
-            "station": "Dining Station",
-            "grams": 75,
-            "factor": 1.65,
-            "category": "Berries",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
             "id": "lenoir_breakfast_9",
-            "name": "Orange Muffins",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.39,
-            "category": "Citrus Fruit",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_breakfast_10",
-            "name": "Blueberry Scone",
-            "station": "Dining Station",
-            "grams": 75,
-            "factor": 1.65,
-            "category": "Berries",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_breakfast_11",
-            "name": "Blueberry Yogurt Parfait",
-            "station": "Dining Station",
-            "grams": 170,
-            "factor": 2.93,
-            "category": "Yogurt",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_breakfast_12",
-            "name": "Apple Cinnamon Quickbread (Made Without Gluten)",
-            "station": "Dining Station",
-            "grams": 130,
-            "factor": 0.36,
-            "category": "Apples",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_breakfast_13",
             "name": "Chocolate Cappucino Muffin",
             "station": "Dining Station",
             "grams": 70,
@@ -148,7 +108,37 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_14",
+            "id": "lenoir_breakfast_10",
+            "name": "Vegan Cranberry Orange Quickbread",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.39,
+            "category": "Citrus Fruit",
+            "group": "fruit",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_breakfast_11",
+            "name": "Orange Muffins",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.39,
+            "category": "Citrus Fruit",
+            "group": "fruit",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_breakfast_12",
+            "name": "Honey Peach Berry Bowl",
+            "station": "Dining Station",
+            "grams": 75,
+            "factor": 1.65,
+            "category": "Berries",
+            "group": "fruit",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_breakfast_13",
             "name": "Strawberry Cream Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -158,7 +148,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_15",
+            "id": "lenoir_breakfast_14",
             "name": "Housemade Veggie Cream Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -168,7 +158,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_16",
+            "id": "lenoir_breakfast_15",
             "name": "Cream Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -178,7 +168,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_17",
+            "id": "lenoir_breakfast_16",
             "name": "Grits",
             "station": "Dining Station",
             "grams": 45,
@@ -188,7 +178,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_18",
+            "id": "lenoir_breakfast_17",
             "name": "Old Fashioned Oatmeal",
             "station": "Dining Station",
             "grams": 45,
@@ -198,7 +188,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_19",
+            "id": "lenoir_breakfast_18",
             "name": "Southern Biscuit",
             "station": "Dining Station",
             "grams": 70,
@@ -208,7 +198,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_20",
+            "id": "lenoir_breakfast_19",
             "name": "Sausage Gravy",
             "station": "Dining Station",
             "grams": 85,
@@ -218,18 +208,38 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_breakfast_21",
-            "name": "Egg & Cheese Biscuit",
+            "id": "lenoir_breakfast_20",
+            "name": "Spinach & Cheese Omelet",
             "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
+            "grams": 100,
+            "factor": 3.66,
+            "category": "Eggs",
             "group": "dairy",
-            "swap": ""
+            "swap": "protein"
+          },
+          {
+            "id": "lenoir_breakfast_21",
+            "name": "Bacon & Cheese Omelet",
+            "station": "Dining Station",
+            "grams": 85,
+            "factor": 9.83,
+            "category": "Pork (pig meat)",
+            "group": "meat",
+            "swap": "protein"
           },
           {
             "id": "lenoir_breakfast_22",
-            "name": "Tofu-Potato Hash",
+            "name": "Cheddar Omelet",
+            "station": "Dining Station",
+            "grams": 100,
+            "factor": 3.66,
+            "category": "Eggs",
+            "group": "dairy",
+            "swap": "protein"
+          },
+          {
+            "id": "lenoir_breakfast_23",
+            "name": "Turmeric Tofu Scramble",
             "station": "Dining Station",
             "grams": 113,
             "factor": 1.75,
@@ -238,7 +248,7 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_breakfast_23",
+            "id": "lenoir_breakfast_24",
             "name": "Hard Boiled Egg",
             "station": "Dining Station",
             "grams": 100,
@@ -248,7 +258,7 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_breakfast_24",
+            "id": "lenoir_breakfast_25",
             "name": "Breakfast Vegetable Fried Rice",
             "station": "Dining Station",
             "grams": 55,
@@ -258,7 +268,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_25",
+            "id": "lenoir_breakfast_26",
             "name": "Cottage Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -268,7 +278,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_26",
+            "id": "lenoir_breakfast_27",
             "name": "Diced Watermelon",
             "station": "Dining Station",
             "grams": 140,
@@ -278,7 +288,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_27",
+            "id": "lenoir_breakfast_28",
             "name": "Plain Greek Yogurt",
             "station": "Dining Station",
             "grams": 170,
@@ -288,7 +298,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_28",
+            "id": "lenoir_breakfast_29",
             "name": "Vanilla Yogurt",
             "station": "Dining Station",
             "grams": 170,
@@ -298,7 +308,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_29",
+            "id": "lenoir_breakfast_30",
             "name": "Nonfat Strawberry Yogurt",
             "station": "Dining Station",
             "grams": 170,
@@ -308,7 +318,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_30",
+            "id": "lenoir_breakfast_31",
             "name": "Applesauce",
             "station": "Dining Station",
             "grams": 130,
@@ -318,7 +328,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_31",
+            "id": "lenoir_breakfast_32",
             "name": "Orange Slices",
             "station": "Dining Station",
             "grams": 90,
@@ -328,7 +338,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_32",
+            "id": "lenoir_breakfast_33",
             "name": "Diced Pineapple",
             "station": "Dining Station",
             "grams": 140,
@@ -338,7 +348,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_33",
+            "id": "lenoir_breakfast_34",
             "name": "Honeydew Melon",
             "station": "Dining Station",
             "grams": 140,
@@ -348,7 +358,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_34",
+            "id": "lenoir_breakfast_35",
             "name": "Cantaloupe",
             "station": "Dining Station",
             "grams": 140,
@@ -358,7 +368,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_35",
+            "id": "lenoir_breakfast_36",
             "name": "Oats and Honey Granola",
             "station": "Dining Station",
             "grams": 45,
@@ -368,7 +378,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_36",
+            "id": "lenoir_breakfast_37",
             "name": "Cinnamon Toast Crunch\u2122",
             "station": "Dining Station",
             "grams": 70,
@@ -378,7 +388,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_37",
+            "id": "lenoir_breakfast_38",
             "name": "Apple Jacks\u00ae",
             "station": "Dining Station",
             "grams": 130,
@@ -388,7 +398,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_38",
+            "id": "lenoir_breakfast_39",
             "name": "Whole Wheat Bread",
             "station": "Dining Station",
             "grams": 70,
@@ -398,7 +408,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_39",
+            "id": "lenoir_breakfast_40",
             "name": "White Bread",
             "station": "Dining Station",
             "grams": 70,
@@ -408,7 +418,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_40",
+            "id": "lenoir_breakfast_41",
             "name": "Multigrain Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -418,7 +428,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_41",
+            "id": "lenoir_breakfast_42",
             "name": "Blueberry Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -428,7 +438,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_42",
+            "id": "lenoir_breakfast_43",
             "name": "Poppy Seed Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -438,7 +448,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_43",
+            "id": "lenoir_breakfast_44",
             "name": "Sesame Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -448,7 +458,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_44",
+            "id": "lenoir_breakfast_45",
             "name": "Whole Wheat Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -458,7 +468,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_45",
+            "id": "lenoir_breakfast_46",
             "name": "Everything Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -468,7 +478,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_46",
+            "id": "lenoir_breakfast_47",
             "name": "French Toast Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -478,7 +488,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_47",
+            "id": "lenoir_breakfast_48",
             "name": "Cinnamon Raisin Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -488,7 +498,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_48",
+            "id": "lenoir_breakfast_49",
             "name": "Cheddar Jalapeno Bagel",
             "station": "Dining Station",
             "grams": 45,
@@ -498,7 +508,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_49",
+            "id": "lenoir_breakfast_50",
             "name": "Plain Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -508,7 +518,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_50",
+            "id": "lenoir_breakfast_51",
             "name": "Bob's Red Mill\u00ae Gluten Free Oats",
             "station": "Dining Station",
             "grams": 45,
@@ -518,7 +528,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_51",
+            "id": "lenoir_breakfast_52",
             "name": "Made Good\u00ae Organic Soft Baked Blueberry Oat Bars",
             "station": "Dining Station",
             "grams": 75,
@@ -528,7 +538,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_52",
+            "id": "lenoir_breakfast_53",
             "name": "Made Good\u00ae Organic Crunchy Oats and Dark Chocolate Squares",
             "station": "Dining Station",
             "grams": 45,
@@ -538,7 +548,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_53",
+            "id": "lenoir_breakfast_54",
             "name": "That's It\u00ae Apple & Mango Fruit Bar",
             "station": "Dining Station",
             "grams": 130,
@@ -548,7 +558,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_54",
+            "id": "lenoir_breakfast_55",
             "name": "That's It\u00ae Apple & Cherry Fruit Bar",
             "station": "Dining Station",
             "grams": 130,
@@ -558,7 +568,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_55",
+            "id": "lenoir_breakfast_56",
             "name": "That's It\u00ae Apple & Blueberry Fruit Bar",
             "station": "Dining Station",
             "grams": 75,
@@ -568,7 +578,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_56",
+            "id": "lenoir_breakfast_57",
             "name": "Bob's Red Mill\u00ae GF Apple & Cinnamon Oats",
             "station": "Dining Station",
             "grams": 45,
@@ -578,7 +588,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_57",
+            "id": "lenoir_breakfast_58",
             "name": "Oatmilk",
             "station": "Dining Station",
             "grams": 245,
@@ -588,7 +598,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_breakfast_58",
+            "id": "lenoir_breakfast_59",
             "name": "Whole Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -598,7 +608,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_breakfast_59",
+            "id": "lenoir_breakfast_60",
             "name": "Soymilk",
             "station": "Dining Station",
             "grams": 245,
@@ -608,7 +618,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_breakfast_60",
+            "id": "lenoir_breakfast_61",
             "name": "Skim Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -618,7 +628,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_breakfast_61",
+            "id": "lenoir_breakfast_62",
             "name": "2% Reduced Fat Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -628,7 +638,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_breakfast_62",
+            "id": "lenoir_breakfast_63",
             "name": "1% Chocolate Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -638,7 +648,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_breakfast_63",
+            "id": "lenoir_breakfast_64",
             "name": "Larry's\u00ae Decaf Coffee",
             "station": "Dining Station",
             "grams": 10,
@@ -648,7 +658,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_64",
+            "id": "lenoir_breakfast_65",
             "name": "Larry's\u00ae Coffee",
             "station": "Dining Station",
             "grams": 10,
@@ -658,7 +668,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_65",
+            "id": "lenoir_breakfast_66",
             "name": "100% Apple Juice",
             "station": "Dining Station",
             "grams": 130,
@@ -668,7 +678,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_66",
+            "id": "lenoir_breakfast_67",
             "name": "100% Orange Juice",
             "station": "Dining Station",
             "grams": 90,
@@ -678,7 +688,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_67",
+            "id": "lenoir_breakfast_68",
             "name": "Strawberry Kiwi Juice",
             "station": "Dining Station",
             "grams": 75,
@@ -688,7 +698,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_68",
+            "id": "lenoir_breakfast_69",
             "name": "Gatorade\u00ae Orange",
             "station": "Dining Station",
             "grams": 90,
@@ -698,7 +708,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_breakfast_69",
+            "id": "lenoir_breakfast_70",
             "name": "Sunkist\u00ae Orange",
             "station": "Dining Station",
             "grams": 90,
@@ -753,37 +763,37 @@
           },
           {
             "id": "lenoir_lunch_4",
-            "name": "Argentine Meatball",
+            "name": "Dirty Rice",
             "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_5",
-            "name": "Cauliflower Potato Mash",
-            "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
+            "grams": 55,
+            "factor": 2.53,
+            "category": "Rice",
             "group": "grain",
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_6",
-            "name": "Beyond\u2122 Spicy Italian Sausage and Peppers",
+            "id": "lenoir_lunch_5",
+            "name": "Chicken Nuggets",
             "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
+            "grams": 113,
+            "factor": 4.4,
+            "category": "Poultry",
             "group": "meat",
             "swap": "protein"
           },
           {
+            "id": "lenoir_lunch_6",
+            "name": "Fresh Collard Greens",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.5,
+            "category": "Other vegetables",
+            "group": "veg",
+            "swap": ""
+          },
+          {
             "id": "lenoir_lunch_7",
-            "name": "Roasted Eggplant",
+            "name": "Roasted Zucchini",
             "station": "Dining Station",
             "grams": 90,
             "factor": 0.5,
@@ -793,27 +803,17 @@
           },
           {
             "id": "lenoir_lunch_8",
-            "name": "Seasoned Black Beans",
+            "name": "Roasted Sweet Potato",
             "station": "Dining Station",
-            "grams": 60,
-            "factor": 1.68,
-            "category": "Beans and pulses (dried)",
-            "group": "plant",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_9",
-            "name": "Roasted Grape Tomatoes",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.69,
-            "category": "Tomatoes",
-            "group": "veg",
+            "grams": 120,
+            "factor": 0.55,
+            "category": "Potatoes",
+            "group": "grain",
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_10",
-            "name": "Halal Honey BBQ Chicken",
+            "id": "lenoir_lunch_9",
+            "name": "Citrus Chili Chicken Wings",
             "station": "Dining Station",
             "grams": 113,
             "factor": 4.4,
@@ -822,8 +822,8 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_lunch_11",
-            "name": "Broccoli Florets",
+            "id": "lenoir_lunch_10",
+            "name": "Roasted Broccoli and Cauliflower",
             "station": "Dining Station",
             "grams": 85,
             "factor": 0.62,
@@ -832,17 +832,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_12",
-            "name": "Sauteed Squash",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_13",
+            "id": "lenoir_lunch_11",
             "name": "Wild Rice",
             "station": "Dining Station",
             "grams": 55,
@@ -852,7 +842,17 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_14",
+            "id": "lenoir_lunch_12",
+            "name": "Blueberry Swirl Cheesecake",
+            "station": "Dining Station",
+            "grams": 75,
+            "factor": 1.65,
+            "category": "Berries",
+            "group": "fruit",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_13",
             "name": "Rice Krispie Treats",
             "station": "Dining Station",
             "grams": 55,
@@ -862,7 +862,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_15",
+            "id": "lenoir_lunch_14",
             "name": "Strawberry Cream Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -872,7 +872,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_16",
+            "id": "lenoir_lunch_15",
             "name": "Housemade Veggie Cream Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -882,7 +882,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_17",
+            "id": "lenoir_lunch_16",
             "name": "Cream Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -892,17 +892,17 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_18",
-            "name": "Italian Sausage",
+            "id": "lenoir_lunch_17",
+            "name": "Italian Style Meatball",
             "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
+            "grams": 113,
+            "factor": 41.35,
+            "category": "Beef & buffalo meat",
             "group": "meat",
             "swap": "protein"
           },
           {
-            "id": "lenoir_lunch_19",
+            "id": "lenoir_lunch_18",
             "name": "Roasted Squash and Zucchini",
             "station": "Dining Station",
             "grams": 90,
@@ -912,7 +912,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_20",
+            "id": "lenoir_lunch_19",
             "name": "Whole Grain Penne",
             "station": "Dining Station",
             "grams": 70,
@@ -922,7 +922,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_21",
+            "id": "lenoir_lunch_20",
             "name": "Pasta Noodles",
             "station": "Dining Station",
             "grams": 70,
@@ -932,18 +932,28 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_22",
-            "name": "Gouda and Shrimp Mac & Cheese",
+            "id": "lenoir_lunch_21",
+            "name": "Pea & \nMushroom Tortellini Alfredo",
             "station": "Dining Station",
-            "grams": 85,
-            "factor": 21.13,
-            "category": "Crustaceans",
-            "group": "meat",
+            "grams": 90,
+            "factor": 0.5,
+            "category": "Other vegetables",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_22",
+            "name": "Soy Nuggets",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 1.75,
+            "category": "Soybeans/Tofu",
+            "group": "plant",
             "swap": "protein"
           },
           {
             "id": "lenoir_lunch_23",
-            "name": "Bruschetta Garlic Pizza",
+            "name": "Loaded Pizza",
             "station": "Dining Station",
             "grams": 115,
             "factor": 3.35,
@@ -993,23 +1003,23 @@
           },
           {
             "id": "lenoir_lunch_28",
-            "name": "Poke Tuna",
+            "name": "Cajun Shrimp Bites",
             "station": "Dining Station",
-            "grams": 113,
-            "factor": 4.98,
-            "category": "Fish (finfish)",
+            "grams": 85,
+            "factor": 21.13,
+            "category": "Crustaceans",
             "group": "meat",
             "swap": "protein"
           },
           {
             "id": "lenoir_lunch_29",
-            "name": "Crispy Tofu",
+            "name": "Cilantro Lime Rice",
             "station": "Dining Station",
-            "grams": 113,
-            "factor": 1.75,
-            "category": "Soybeans/Tofu",
-            "group": "plant",
-            "swap": "protein"
+            "grams": 55,
+            "factor": 2.53,
+            "category": "Rice",
+            "group": "grain",
+            "swap": ""
           },
           {
             "id": "lenoir_lunch_30",
@@ -1023,177 +1033,7 @@
           },
           {
             "id": "lenoir_lunch_31",
-            "name": "Edamame",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 1.75,
-            "category": "Soybeans/Tofu",
-            "group": "plant",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_32",
-            "name": "Green Cabbage",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 0.62,
-            "category": "Cabbages and other Brassicas",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_33",
-            "name": "Carrot Ginger Soup",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 0.31,
-            "category": "Root Vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_34",
-            "name": "Beef, Mushroom & Barley Soup",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_35",
-            "name": "Chicken & Cheese Quesadilla",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 4.4,
-            "category": "Poultry",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_36",
-            "name": "Beyond Beef Quesadilla",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_37",
-            "name": "Shoestring Fries",
-            "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_38",
-            "name": "Spring Salad Mix",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_39",
-            "name": "Baby Spinach",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_40",
-            "name": "Grape Tomatoes",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.69,
-            "category": "Tomatoes",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_41",
-            "name": "Orange Slices",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.39,
-            "category": "Citrus Fruit",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_42",
-            "name": "Honeydew Melon",
-            "station": "Dining Station",
-            "grams": 140,
-            "factor": 0.45,
-            "category": "Melons & Tropical Fruit",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_43",
-            "name": "Diced Pineapple",
-            "station": "Dining Station",
-            "grams": 140,
-            "factor": 0.45,
-            "category": "Melons & Tropical Fruit",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_44",
-            "name": "Cantaloupe",
-            "station": "Dining Station",
-            "grams": 140,
-            "factor": 0.45,
-            "category": "Melons & Tropical Fruit",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_45",
-            "name": "Diced Watermelon",
-            "station": "Dining Station",
-            "grams": 140,
-            "factor": 0.45,
-            "category": "Melons & Tropical Fruit",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_46",
-            "name": "Applesauce",
-            "station": "Dining Station",
-            "grams": 130,
-            "factor": 0.36,
-            "category": "Apples",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_47",
-            "name": "Plain Greek Yogurt",
-            "station": "Dining Station",
-            "grams": 170,
-            "factor": 2.93,
-            "category": "Yogurt",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_48",
-            "name": "Cottage Cheese",
+            "name": "Monterey Jack Cheese",
             "station": "Dining Station",
             "grams": 45,
             "factor": 8.69,
@@ -1202,47 +1042,27 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_49",
-            "name": "Tofu",
+            "id": "lenoir_lunch_32",
+            "name": "Seasoned Black Beans",
             "station": "Dining Station",
-            "grams": 113,
-            "factor": 1.75,
-            "category": "Soybeans/Tofu",
+            "grams": 60,
+            "factor": 1.68,
+            "category": "Beans and pulses (dried)",
             "group": "plant",
             "swap": "protein"
           },
           {
-            "id": "lenoir_lunch_50",
-            "name": "Cage-Free Hard-Boiled Egg",
-            "station": "Dining Station",
-            "grams": 100,
-            "factor": 3.66,
-            "category": "Eggs",
-            "group": "dairy",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_51",
-            "name": "Diced Chicken",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 4.4,
-            "category": "Poultry",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_52",
-            "name": "Bacon Pieces",
+            "id": "lenoir_lunch_33",
+            "name": "Jalapeno Slaw",
             "station": "Dining Station",
             "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
+            "factor": 0.62,
+            "category": "Cabbages and other Brassicas",
+            "group": "veg",
+            "swap": ""
           },
           {
-            "id": "lenoir_lunch_53",
+            "id": "lenoir_lunch_34",
             "name": "Shredded Cheddar Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -1252,18 +1072,8 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_54",
-            "name": "Feta Cheese Crumbles",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_55",
-            "name": "Hummus",
+            "id": "lenoir_lunch_35",
+            "name": "Tomato Lentil Masala",
             "station": "Dining Station",
             "grams": 60,
             "factor": 1.68,
@@ -1272,88 +1082,8 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_lunch_56",
-            "name": "Tomato Cucumber Salad",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.69,
-            "category": "Tomatoes",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_57",
-            "name": "Antipasto Salad",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_58",
-            "name": "Mediterranean Pasta Salad",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_59",
-            "name": "Sub Roll CDS",
-            "station": "Dining Station",
-            "grams": 55,
-            "factor": 2.53,
-            "category": "Rice",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_60",
-            "name": "Marble Rye Bread-CDS",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_61",
-            "name": "Whole Wheat Bread",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_62",
-            "name": "Tomatoes",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.69,
-            "category": "Tomatoes",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_63",
-            "name": "Banana Peppers",
-            "station": "Dining Station",
-            "grams": 110,
-            "factor": 0.71,
-            "category": "Bananas",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_64",
-            "name": "Potato Chips",
+            "id": "lenoir_lunch_36",
+            "name": "Potato and Leek Soup",
             "station": "Dining Station",
             "grams": 120,
             "factor": 0.55,
@@ -1362,8 +1092,8 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_65",
-            "name": "Vegan Cheddar Cheese Slice",
+            "id": "lenoir_lunch_37",
+            "name": "Chili Cheese Dog",
             "station": "Dining Station",
             "grams": 45,
             "factor": 8.69,
@@ -1372,510 +1102,8 @@
             "swap": ""
           },
           {
-            "id": "lenoir_lunch_66",
-            "name": "Swiss Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_67",
-            "name": "Cheddar Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_68",
-            "name": "American Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_69",
-            "name": "Chunky Chicken Salad",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 4.4,
-            "category": "Poultry",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_70",
-            "name": "Sliced Turkey",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 4.4,
-            "category": "Poultry",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_71",
-            "name": "Sliced Roast Beef",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_72",
-            "name": "Sliced Ham",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_lunch_73",
-            "name": "Oats and Honey Granola",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 2.3,
-            "category": "Oats / Maize",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_74",
-            "name": "Cinnamon Toast Crunch\u2122",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_75",
-            "name": "Apple Jacks\u00ae",
-            "station": "Dining Station",
-            "grams": 130,
-            "factor": 0.36,
-            "category": "Apples",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_76",
-            "name": "White Bread",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_77",
-            "name": "Multigrain Bagel",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_78",
-            "name": "Blueberry Bagel",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_79",
-            "name": "Poppy Seed Bagel",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_80",
-            "name": "Sesame Bagel",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_81",
-            "name": "Whole Wheat Bagel",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_82",
-            "name": "Everything Bagel",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_83",
-            "name": "French Toast Bagel",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_84",
-            "name": "Cinnamon Raisin Bagel",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_85",
-            "name": "Cheddar Jalapeno Bagel",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_86",
-            "name": "Plain Bagel",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_87",
-            "name": "Bob's Red Mill\u00ae Gluten Free Oats",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 2.3,
-            "category": "Oats / Maize",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_88",
-            "name": "Made Good\u00ae Organic Soft Baked Blueberry Oat Bars",
-            "station": "Dining Station",
-            "grams": 75,
-            "factor": 1.65,
-            "category": "Berries",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_89",
-            "name": "Made Good\u00ae Organic Crunchy Oats and Dark Chocolate Squares",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 2.3,
-            "category": "Oats / Maize",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_90",
-            "name": "That's It\u00ae Apple & Mango Fruit Bar",
-            "station": "Dining Station",
-            "grams": 130,
-            "factor": 0.36,
-            "category": "Apples",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_91",
-            "name": "That's It\u00ae Apple & Cherry Fruit Bar",
-            "station": "Dining Station",
-            "grams": 130,
-            "factor": 0.36,
-            "category": "Apples",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_92",
-            "name": "That's It\u00ae Apple & Blueberry Fruit Bar",
-            "station": "Dining Station",
-            "grams": 75,
-            "factor": 1.65,
-            "category": "Berries",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_93",
-            "name": "Bob's Red Mill\u00ae GF Apple & Cinnamon Oats",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 2.3,
-            "category": "Oats / Maize",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_94",
-            "name": "Oatmilk",
-            "station": "Dining Station",
-            "grams": 245,
-            "factor": 0.89,
-            "category": "Oat milk",
-            "group": "dairy",
-            "swap": "milk"
-          },
-          {
-            "id": "lenoir_lunch_95",
-            "name": "Whole Milk",
-            "station": "Dining Station",
-            "grams": 245,
-            "factor": 2.17,
-            "category": "Milk (cow's milk)",
-            "group": "dairy",
-            "swap": "milk"
-          },
-          {
-            "id": "lenoir_lunch_96",
-            "name": "Soymilk",
-            "station": "Dining Station",
-            "grams": 245,
-            "factor": 0.48,
-            "category": "Soy milk",
-            "group": "dairy",
-            "swap": "milk"
-          },
-          {
-            "id": "lenoir_lunch_97",
-            "name": "Skim Milk",
-            "station": "Dining Station",
-            "grams": 245,
-            "factor": 2.17,
-            "category": "Milk (cow's milk)",
-            "group": "dairy",
-            "swap": "milk"
-          },
-          {
-            "id": "lenoir_lunch_98",
-            "name": "2% Reduced Fat Milk",
-            "station": "Dining Station",
-            "grams": 245,
-            "factor": 2.17,
-            "category": "Milk (cow's milk)",
-            "group": "dairy",
-            "swap": "milk"
-          },
-          {
-            "id": "lenoir_lunch_99",
-            "name": "1% Chocolate Milk",
-            "station": "Dining Station",
-            "grams": 245,
-            "factor": 2.17,
-            "category": "Milk (cow's milk)",
-            "group": "dairy",
-            "swap": "milk"
-          },
-          {
-            "id": "lenoir_lunch_100",
-            "name": "Larry's\u00ae Decaf Coffee",
-            "station": "Dining Station",
-            "grams": 10,
-            "factor": 16.7,
-            "category": "Coffee",
-            "group": "drink",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_101",
-            "name": "Larry's\u00ae Coffee",
-            "station": "Dining Station",
-            "grams": 10,
-            "factor": 16.7,
-            "category": "Coffee",
-            "group": "drink",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_102",
-            "name": "100% Apple Juice",
-            "station": "Dining Station",
-            "grams": 130,
-            "factor": 0.36,
-            "category": "Apples",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_103",
-            "name": "100% Orange Juice",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.39,
-            "category": "Citrus Fruit",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_104",
-            "name": "Strawberry Kiwi Juice",
-            "station": "Dining Station",
-            "grams": 75,
-            "factor": 1.65,
-            "category": "Berries",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_105",
-            "name": "Gatorade\u00ae Orange",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.39,
-            "category": "Citrus Fruit",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_lunch_106",
-            "name": "Sunkist\u00ae Orange",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.39,
-            "category": "Citrus Fruit",
-            "group": "fruit",
-            "swap": ""
-          }
-        ],
-        "dinner": [
-          {
-            "id": "lenoir_dinner_0",
-            "name": "Waffle",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_1",
-            "name": "Apple Compote",
-            "station": "Dining Station",
-            "grams": 130,
-            "factor": 0.36,
-            "category": "Apples",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_2",
-            "name": "Blueberry Compote",
-            "station": "Dining Station",
-            "grams": 75,
-            "factor": 1.65,
-            "category": "Berries",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_3",
-            "name": "Strawberry Compote",
-            "station": "Dining Station",
-            "grams": 75,
-            "factor": 1.65,
-            "category": "Berries",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_4",
-            "name": "Chicken Pot Pie",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 4.4,
-            "category": "Poultry",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_5",
-            "name": "Sauteed Squash",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_6",
-            "name": "Wild Rice",
-            "station": "Dining Station",
-            "grams": 55,
-            "factor": 2.53,
-            "category": "Rice",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_7",
-            "name": "All American Beyond\u2122 Burger",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_8",
-            "name": "Roasted Grape Tomatoes",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.69,
-            "category": "Tomatoes",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_9",
-            "name": "Old Bay French Fries",
+            "id": "lenoir_lunch_38",
+            "name": "Twister Fries CDS",
             "station": "Dining Station",
             "grams": 120,
             "factor": 0.55,
@@ -1884,247 +1112,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_10",
-            "name": "Roast Beef Sirloin",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_11",
-            "name": "Roasted Butternut Squash with Sage",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_12",
-            "name": "Rice Krispie Treats",
-            "station": "Dining Station",
-            "grams": 55,
-            "factor": 2.53,
-            "category": "Rice",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_13",
-            "name": "Strawberry Cream Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_14",
-            "name": "Housemade Veggie Cream Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_15",
-            "name": "Cream Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_16",
-            "name": "Italian Sausage",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_17",
-            "name": "Roasted Squash and Zucchini",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_18",
-            "name": "Whole Grain Penne",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_19",
-            "name": "Pasta Noodles",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_20",
-            "name": "Gouda and Shrimp Mac & Cheese",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 21.13,
-            "category": "Crustaceans",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_21",
-            "name": "Bruschetta Garlic Pizza",
-            "station": "Dining Station",
-            "grams": 115,
-            "factor": 3.35,
-            "category": "Wheat/Rye & Cheese blend",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_22",
-            "name": "Cheese Pizza",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_23",
-            "name": "Pepperoni Pizza",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_24",
-            "name": "Cheese Bread",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_25",
-            "name": "Vegan Cheese Pizza",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_26",
-            "name": "Poke Tuna",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 4.98,
-            "category": "Fish (finfish)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_27",
-            "name": "Crispy Tofu",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 1.75,
-            "category": "Soybeans/Tofu",
-            "group": "plant",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_28",
-            "name": "Brown Rice",
-            "station": "Dining Station",
-            "grams": 55,
-            "factor": 2.53,
-            "category": "Rice",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_29",
-            "name": "Edamame",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 1.75,
-            "category": "Soybeans/Tofu",
-            "group": "plant",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_30",
-            "name": "Green Cabbage",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 0.62,
-            "category": "Cabbages and other Brassicas",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_31",
-            "name": "Carrot Ginger Soup",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 0.31,
-            "category": "Root Vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_32",
-            "name": "Beef, Mushroom & Barley Soup",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_33",
-            "name": "Korean Pork Sandwich",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_34",
+            "id": "lenoir_lunch_39",
             "name": "Black Bean Burger Patty",
             "station": "Dining Station",
             "grams": 113,
@@ -2134,17 +1122,17 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_dinner_35",
-            "name": "Twister Fries",
+            "id": "lenoir_lunch_40",
+            "name": "Veggie Toppings",
             "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
-            "group": "grain",
+            "grams": 90,
+            "factor": 0.5,
+            "category": "Other vegetables",
+            "group": "veg",
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_36",
+            "id": "lenoir_lunch_41",
             "name": "Sliced Cheddar Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -2154,17 +1142,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_37",
-            "name": "Tomatoes",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.69,
-            "category": "Tomatoes",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_38",
+            "id": "lenoir_lunch_42",
             "name": "Vegan Sliced Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -2174,7 +1152,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_39",
+            "id": "lenoir_lunch_43",
             "name": "Spring Salad Mix",
             "station": "Dining Station",
             "grams": 90,
@@ -2184,7 +1162,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_40",
+            "id": "lenoir_lunch_44",
             "name": "Baby Spinach",
             "station": "Dining Station",
             "grams": 90,
@@ -2194,7 +1172,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_41",
+            "id": "lenoir_lunch_45",
             "name": "Grape Tomatoes",
             "station": "Dining Station",
             "grams": 90,
@@ -2204,7 +1182,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_42",
+            "id": "lenoir_lunch_46",
             "name": "Orange Slices",
             "station": "Dining Station",
             "grams": 90,
@@ -2214,7 +1192,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_43",
+            "id": "lenoir_lunch_47",
             "name": "Honeydew Melon",
             "station": "Dining Station",
             "grams": 140,
@@ -2224,7 +1202,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_44",
+            "id": "lenoir_lunch_48",
             "name": "Diced Pineapple",
             "station": "Dining Station",
             "grams": 140,
@@ -2234,7 +1212,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_45",
+            "id": "lenoir_lunch_49",
             "name": "Cantaloupe",
             "station": "Dining Station",
             "grams": 140,
@@ -2244,7 +1222,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_46",
+            "id": "lenoir_lunch_50",
             "name": "Diced Watermelon",
             "station": "Dining Station",
             "grams": 140,
@@ -2254,7 +1232,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_47",
+            "id": "lenoir_lunch_51",
             "name": "Applesauce",
             "station": "Dining Station",
             "grams": 130,
@@ -2264,7 +1242,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_48",
+            "id": "lenoir_lunch_52",
             "name": "Plain Greek Yogurt",
             "station": "Dining Station",
             "grams": 170,
@@ -2274,7 +1252,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_49",
+            "id": "lenoir_lunch_53",
             "name": "Cottage Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -2284,7 +1262,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_50",
+            "id": "lenoir_lunch_54",
             "name": "Tofu",
             "station": "Dining Station",
             "grams": 113,
@@ -2294,7 +1272,17 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_dinner_51",
+            "id": "lenoir_lunch_55",
+            "name": "Edamame",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 1.75,
+            "category": "Soybeans/Tofu",
+            "group": "plant",
+            "swap": "protein"
+          },
+          {
+            "id": "lenoir_lunch_56",
             "name": "Cage-Free Hard-Boiled Egg",
             "station": "Dining Station",
             "grams": 100,
@@ -2304,7 +1292,7 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_dinner_52",
+            "id": "lenoir_lunch_57",
             "name": "Diced Chicken",
             "station": "Dining Station",
             "grams": 113,
@@ -2314,7 +1302,7 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_dinner_53",
+            "id": "lenoir_lunch_58",
             "name": "Bacon Pieces",
             "station": "Dining Station",
             "grams": 85,
@@ -2324,17 +1312,7 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_dinner_54",
-            "name": "Shredded Cheddar Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_55",
+            "id": "lenoir_lunch_59",
             "name": "Feta Cheese Crumbles",
             "station": "Dining Station",
             "grams": 45,
@@ -2344,7 +1322,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_56",
+            "id": "lenoir_lunch_60",
             "name": "Hummus",
             "station": "Dining Station",
             "grams": 60,
@@ -2354,7 +1332,7 @@
             "swap": "protein"
           },
           {
-            "id": "lenoir_dinner_57",
+            "id": "lenoir_lunch_61",
             "name": "Tomato Cucumber Salad",
             "station": "Dining Station",
             "grams": 90,
@@ -2364,7 +1342,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_58",
+            "id": "lenoir_lunch_62",
             "name": "Antipasto Salad",
             "station": "Dining Station",
             "grams": 90,
@@ -2374,7 +1352,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_59",
+            "id": "lenoir_lunch_63",
             "name": "Mediterranean Pasta Salad",
             "station": "Dining Station",
             "grams": 70,
@@ -2384,167 +1362,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_60",
-            "name": "Sub Roll CDS",
-            "station": "Dining Station",
-            "grams": 55,
-            "factor": 2.53,
-            "category": "Rice",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_61",
-            "name": "Marble Rye Bread-CDS",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_62",
-            "name": "Whole Wheat Bread",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_63",
-            "name": "Banana Peppers",
-            "station": "Dining Station",
-            "grams": 110,
-            "factor": 0.71,
-            "category": "Bananas",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_64",
-            "name": "Potato Chips",
-            "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_65",
-            "name": "Vegan Cheddar Cheese Slice",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_66",
-            "name": "Swiss Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_67",
-            "name": "Cheddar Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_68",
-            "name": "American Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_69",
-            "name": "Chunky Chicken Salad",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 4.4,
-            "category": "Poultry",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_70",
-            "name": "Sliced Turkey",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 4.4,
-            "category": "Poultry",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_71",
-            "name": "Sliced Roast Beef",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_72",
-            "name": "Sliced Ham",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "lenoir_dinner_73",
-            "name": "Oats and Honey Granola",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 2.3,
-            "category": "Oats / Maize",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_74",
-            "name": "Cinnamon Toast Crunch\u2122",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_75",
-            "name": "Apple Jacks\u00ae",
-            "station": "Dining Station",
-            "grams": 130,
-            "factor": 0.36,
-            "category": "Apples",
-            "group": "fruit",
-            "swap": ""
-          },
-          {
-            "id": "lenoir_dinner_76",
+            "id": "lenoir_lunch_64",
             "name": "White Bread",
             "station": "Dining Station",
             "grams": 70,
@@ -2554,7 +1372,177 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_77",
+            "id": "lenoir_lunch_65",
+            "name": "Sub Roll CDS",
+            "station": "Dining Station",
+            "grams": 55,
+            "factor": 2.53,
+            "category": "Rice",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_66",
+            "name": "Marble Rye Bread-CDS",
+            "station": "Dining Station",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_67",
+            "name": "Whole Wheat Bread",
+            "station": "Dining Station",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_68",
+            "name": "Tomatoes",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.69,
+            "category": "Tomatoes",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_69",
+            "name": "Banana Peppers",
+            "station": "Dining Station",
+            "grams": 110,
+            "factor": 0.71,
+            "category": "Bananas",
+            "group": "fruit",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_70",
+            "name": "Potato Chips",
+            "station": "Dining Station",
+            "grams": 120,
+            "factor": 0.55,
+            "category": "Potatoes",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_71",
+            "name": "Vegan Cheddar Cheese Slice",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_72",
+            "name": "Swiss Cheese",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_73",
+            "name": "Cheddar Cheese",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_74",
+            "name": "American Cheese",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_75",
+            "name": "Chunky Chicken Salad",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 4.4,
+            "category": "Poultry",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "lenoir_lunch_76",
+            "name": "Sliced Turkey",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 4.4,
+            "category": "Poultry",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "lenoir_lunch_77",
+            "name": "Sliced Roast Beef",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 41.35,
+            "category": "Beef & buffalo meat",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "lenoir_lunch_78",
+            "name": "Sliced Ham",
+            "station": "Dining Station",
+            "grams": 85,
+            "factor": 9.83,
+            "category": "Pork (pig meat)",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "lenoir_lunch_79",
+            "name": "Oats and Honey Granola",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 2.3,
+            "category": "Oats / Maize",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_80",
+            "name": "Cinnamon Toast Crunch\u2122",
+            "station": "Dining Station",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_81",
+            "name": "Apple Jacks\u00ae",
+            "station": "Dining Station",
+            "grams": 130,
+            "factor": 0.36,
+            "category": "Apples",
+            "group": "fruit",
+            "swap": ""
+          },
+          {
+            "id": "lenoir_lunch_82",
             "name": "Multigrain Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -2564,7 +1552,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_78",
+            "id": "lenoir_lunch_83",
             "name": "Blueberry Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -2574,7 +1562,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_79",
+            "id": "lenoir_lunch_84",
             "name": "Poppy Seed Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -2584,7 +1572,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_80",
+            "id": "lenoir_lunch_85",
             "name": "Sesame Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -2594,7 +1582,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_81",
+            "id": "lenoir_lunch_86",
             "name": "Whole Wheat Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -2604,7 +1592,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_82",
+            "id": "lenoir_lunch_87",
             "name": "Everything Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -2614,7 +1602,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_83",
+            "id": "lenoir_lunch_88",
             "name": "French Toast Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -2624,7 +1612,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_84",
+            "id": "lenoir_lunch_89",
             "name": "Cinnamon Raisin Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -2634,7 +1622,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_85",
+            "id": "lenoir_lunch_90",
             "name": "Cheddar Jalapeno Bagel",
             "station": "Dining Station",
             "grams": 45,
@@ -2644,7 +1632,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_86",
+            "id": "lenoir_lunch_91",
             "name": "Plain Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -2654,7 +1642,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_87",
+            "id": "lenoir_lunch_92",
             "name": "Bob's Red Mill\u00ae Gluten Free Oats",
             "station": "Dining Station",
             "grams": 45,
@@ -2664,7 +1652,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_88",
+            "id": "lenoir_lunch_93",
             "name": "Made Good\u00ae Organic Soft Baked Blueberry Oat Bars",
             "station": "Dining Station",
             "grams": 75,
@@ -2674,7 +1662,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_89",
+            "id": "lenoir_lunch_94",
             "name": "Made Good\u00ae Organic Crunchy Oats and Dark Chocolate Squares",
             "station": "Dining Station",
             "grams": 45,
@@ -2684,7 +1672,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_90",
+            "id": "lenoir_lunch_95",
             "name": "That's It\u00ae Apple & Mango Fruit Bar",
             "station": "Dining Station",
             "grams": 130,
@@ -2694,7 +1682,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_91",
+            "id": "lenoir_lunch_96",
             "name": "That's It\u00ae Apple & Cherry Fruit Bar",
             "station": "Dining Station",
             "grams": 130,
@@ -2704,7 +1692,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_92",
+            "id": "lenoir_lunch_97",
             "name": "That's It\u00ae Apple & Blueberry Fruit Bar",
             "station": "Dining Station",
             "grams": 75,
@@ -2714,7 +1702,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_93",
+            "id": "lenoir_lunch_98",
             "name": "Bob's Red Mill\u00ae GF Apple & Cinnamon Oats",
             "station": "Dining Station",
             "grams": 45,
@@ -2724,7 +1712,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_94",
+            "id": "lenoir_lunch_99",
             "name": "Oatmilk",
             "station": "Dining Station",
             "grams": 245,
@@ -2734,7 +1722,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_dinner_95",
+            "id": "lenoir_lunch_100",
             "name": "Whole Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -2744,7 +1732,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_dinner_96",
+            "id": "lenoir_lunch_101",
             "name": "Soymilk",
             "station": "Dining Station",
             "grams": 245,
@@ -2754,7 +1742,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_dinner_97",
+            "id": "lenoir_lunch_102",
             "name": "Skim Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -2764,7 +1752,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_dinner_98",
+            "id": "lenoir_lunch_103",
             "name": "2% Reduced Fat Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -2774,7 +1762,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_dinner_99",
+            "id": "lenoir_lunch_104",
             "name": "1% Chocolate Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -2784,7 +1772,7 @@
             "swap": "milk"
           },
           {
-            "id": "lenoir_dinner_100",
+            "id": "lenoir_lunch_105",
             "name": "Larry's\u00ae Decaf Coffee",
             "station": "Dining Station",
             "grams": 10,
@@ -2794,7 +1782,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_101",
+            "id": "lenoir_lunch_106",
             "name": "Larry's\u00ae Coffee",
             "station": "Dining Station",
             "grams": 10,
@@ -2804,7 +1792,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_102",
+            "id": "lenoir_lunch_107",
             "name": "100% Apple Juice",
             "station": "Dining Station",
             "grams": 130,
@@ -2814,7 +1802,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_103",
+            "id": "lenoir_lunch_108",
             "name": "100% Orange Juice",
             "station": "Dining Station",
             "grams": 90,
@@ -2824,7 +1812,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_104",
+            "id": "lenoir_lunch_109",
             "name": "Strawberry Kiwi Juice",
             "station": "Dining Station",
             "grams": 75,
@@ -2834,7 +1822,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_105",
+            "id": "lenoir_lunch_110",
             "name": "Gatorade\u00ae Orange",
             "station": "Dining Station",
             "grams": 90,
@@ -2844,7 +1832,7 @@
             "swap": ""
           },
           {
-            "id": "lenoir_dinner_106",
+            "id": "lenoir_lunch_111",
             "name": "Sunkist\u00ae Orange",
             "station": "Dining Station",
             "grams": 90,
@@ -2853,7 +1841,8 @@
             "group": "fruit",
             "swap": ""
           }
-        ]
+        ],
+        "dinner": []
       }
     },
     "chase": {
@@ -2883,17 +1872,17 @@
           },
           {
             "id": "chase_breakfast_2",
-            "name": "Apple Cinnamon Quickbread (Made Without Gluten)",
+            "name": "Vegan Pumpkin Muffin",
             "station": "Dining Station",
-            "grams": 130,
-            "factor": 0.36,
-            "category": "Apples",
-            "group": "fruit",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
+            "group": "grain",
             "swap": ""
           },
           {
             "id": "chase_breakfast_3",
-            "name": "Vegan Blueberry Muffins",
+            "name": "Honey Peach Berry Bowl",
             "station": "Dining Station",
             "grams": 75,
             "factor": 1.65,
@@ -2903,26 +1892,16 @@
           },
           {
             "id": "chase_breakfast_4",
-            "name": "Strawberry Yogurt Parfait",
+            "name": "Orange Muffins",
             "station": "Dining Station",
-            "grams": 170,
-            "factor": 2.93,
-            "category": "Yogurt",
-            "group": "dairy",
+            "grams": 90,
+            "factor": 0.39,
+            "category": "Citrus Fruit",
+            "group": "fruit",
             "swap": ""
           },
           {
             "id": "chase_breakfast_5",
-            "name": "Chocolate Cappucino Muffin",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_breakfast_6",
             "name": "Strawberry Cream Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -2932,7 +1911,7 @@
             "swap": ""
           },
           {
-            "id": "chase_breakfast_7",
+            "id": "chase_breakfast_6",
             "name": "Housemade Veggie Cream Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -2942,7 +1921,7 @@
             "swap": ""
           },
           {
-            "id": "chase_breakfast_8",
+            "id": "chase_breakfast_7",
             "name": "Cream Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -2952,8 +1931,8 @@
             "swap": ""
           },
           {
-            "id": "chase_breakfast_9",
-            "name": "Southwest Tofu Scramble",
+            "id": "chase_breakfast_8",
+            "name": "Tofu Florentine",
             "station": "Dining Station",
             "grams": 113,
             "factor": 1.75,
@@ -2962,7 +1941,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_breakfast_10",
+            "id": "chase_breakfast_9",
             "name": "Impossible\u2122 Sausage Patty",
             "station": "Dining Station",
             "grams": 85,
@@ -2972,27 +1951,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_breakfast_11",
-            "name": "Pork Sausage Links",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_breakfast_12",
-            "name": "Crispy Tater Tots",
-            "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_breakfast_13",
+            "id": "chase_breakfast_10",
             "name": "Scrambled Eggs",
             "station": "Dining Station",
             "grams": 100,
@@ -3002,8 +1961,38 @@
             "swap": "protein"
           },
           {
+            "id": "chase_breakfast_11",
+            "name": "Breakfast Potatoes",
+            "station": "Dining Station",
+            "grams": 120,
+            "factor": 0.55,
+            "category": "Potatoes",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_breakfast_12",
+            "name": "Bacon",
+            "station": "Dining Station",
+            "grams": 85,
+            "factor": 9.83,
+            "category": "Pork (pig meat)",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_breakfast_13",
+            "name": "Old Fashioned Oatmeal",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 2.3,
+            "category": "Oats / Maize",
+            "group": "grain",
+            "swap": ""
+          },
+          {
             "id": "chase_breakfast_14",
-            "name": "Oatmeal",
+            "name": "Grits",
             "station": "Dining Station",
             "grams": 45,
             "factor": 2.3,
@@ -3013,11 +2002,11 @@
           },
           {
             "id": "chase_breakfast_15",
-            "name": "Grits",
+            "name": "Whole Wheat French Toast",
             "station": "Dining Station",
-            "grams": 45,
-            "factor": 2.3,
-            "category": "Oats / Maize",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
             "group": "grain",
             "swap": ""
           },
@@ -3043,23 +2032,23 @@
           },
           {
             "id": "chase_breakfast_18",
-            "name": "Egg, Cheese, and Bacon Quesadilla",
+            "name": "Spicy Chicken Biscuit",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 4.4,
+            "category": "Poultry",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_breakfast_19",
+            "name": "Turkey Bacon",
             "station": "Dining Station",
             "grams": 85,
             "factor": 9.83,
             "category": "Pork (pig meat)",
             "group": "meat",
             "swap": "protein"
-          },
-          {
-            "id": "chase_breakfast_19",
-            "name": "Sweet Potato Hash",
-            "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
-            "group": "grain",
-            "swap": ""
           },
           {
             "id": "chase_breakfast_20",
@@ -3547,7 +2536,7 @@
           },
           {
             "id": "chase_lunch_6",
-            "name": "Creole BBQ Chicken Thigh",
+            "name": "Halal Chimichurri Chicken",
             "station": "Dining Station",
             "grams": 113,
             "factor": 4.4,
@@ -3557,36 +2546,26 @@
           },
           {
             "id": "chase_lunch_7",
-            "name": "Potato Hash",
+            "name": "Veggie Rice Pilaf",
             "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
+            "grams": 55,
+            "factor": 2.53,
+            "category": "Rice",
             "group": "grain",
             "swap": ""
           },
           {
             "id": "chase_lunch_8",
-            "name": "Steamed Okra & Corn",
-            "station": "Dining Station",
-            "grams": 100,
-            "factor": 0.55,
-            "category": "Maize (corn)",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_9",
-            "name": "Beef Strips",
+            "name": "Chipotle Lime Chicken",
             "station": "Dining Station",
             "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
+            "factor": 4.4,
+            "category": "Poultry",
             "group": "meat",
             "swap": "protein"
           },
           {
-            "id": "chase_lunch_10",
+            "id": "chase_lunch_9",
             "name": "Power Slaw Mix",
             "station": "Dining Station",
             "grams": 85,
@@ -3596,8 +2575,18 @@
             "swap": ""
           },
           {
+            "id": "chase_lunch_10",
+            "name": "Roasted Corn and Peppers",
+            "station": "Dining Station",
+            "grams": 100,
+            "factor": 0.55,
+            "category": "Maize (corn)",
+            "group": "veg",
+            "swap": ""
+          },
+          {
             "id": "chase_lunch_11",
-            "name": "Diced Zucchini",
+            "name": "Sliced Zucchini",
             "station": "Dining Station",
             "grams": 90,
             "factor": 0.5,
@@ -3607,97 +2596,7 @@
           },
           {
             "id": "chase_lunch_12",
-            "name": "Crispy Okra",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_13",
-            "name": "Beef Philly Cheesesteak",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_lunch_14",
-            "name": "Grilled Cheese Sandwich",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_15",
-            "name": "Black Bean Burger Patty",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_lunch_16",
-            "name": "Twister Fries",
-            "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_17",
-            "name": "Veggie Toppings",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_18",
-            "name": "American Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_19",
-            "name": "Vegan American Sliced Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_20",
-            "name": "General Tso Cauliflower",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 0.62,
-            "category": "Cabbages and other Brassicas",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_21",
-            "name": "Vegetable Fried Rice",
+            "name": "Brown Rice",
             "station": "Dining Station",
             "grams": 55,
             "factor": 2.53,
@@ -3706,147 +2605,37 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_22",
-            "name": "Chicken Curry Wok",
+            "id": "chase_lunch_13",
+            "name": "Chipotle Tomato Marinade-CDS",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.69,
+            "category": "Tomatoes",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_14",
+            "name": "Santa Fe Beef",
             "station": "Dining Station",
             "grams": 113,
-            "factor": 4.4,
-            "category": "Poultry",
+            "factor": 41.35,
+            "category": "Beef & buffalo meat",
             "group": "meat",
             "swap": "protein"
           },
           {
-            "id": "chase_lunch_23",
-            "name": "Soy Bites",
+            "id": "chase_lunch_15",
+            "name": "Spanish Rice",
             "station": "Dining Station",
-            "grams": 113,
-            "factor": 1.75,
-            "category": "Soybeans/Tofu",
-            "group": "plant",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_lunch_24",
-            "name": "IP3 Vegan Cheese Pizza",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_25",
-            "name": "IP3 Mediterranean Pizza",
-            "station": "Dining Station",
-            "grams": 115,
-            "factor": 3.35,
-            "category": "Wheat/Rye & Cheese blend",
+            "grams": 55,
+            "factor": 2.53,
+            "category": "Rice",
             "group": "grain",
             "swap": ""
           },
           {
-            "id": "chase_lunch_26",
-            "name": "IP3 Cheese Pizza",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_27",
-            "name": "IP3 Margherita Pizza",
-            "station": "Dining Station",
-            "grams": 115,
-            "factor": 3.35,
-            "category": "Wheat/Rye & Cheese blend",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_28",
-            "name": "IP3 Pepperoni Pizza",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_lunch_29",
-            "name": "Pasta Noodles",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_30",
-            "name": "Vegetable Bean Soup",
-            "station": "Dining Station",
-            "grams": 60,
-            "factor": 1.68,
-            "category": "Beans and pulses (dried)",
-            "group": "plant",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_lunch_31",
-            "name": "Kielbasa and Lentil Soup",
-            "station": "Dining Station",
-            "grams": 60,
-            "factor": 1.68,
-            "category": "Beans and pulses (dried)",
-            "group": "plant",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_lunch_32",
-            "name": "Diced Chicken",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 4.4,
-            "category": "Poultry",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_lunch_33",
-            "name": "Baked Russet Potato",
-            "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_34",
-            "name": "Baked Sweet Potato",
-            "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_lunch_35",
-            "name": "Bacon Pieces",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_lunch_36",
+            "id": "chase_lunch_16",
             "name": "Shredded Cheddar Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -3856,7 +2645,187 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_37",
+            "id": "chase_lunch_17",
+            "name": "Roasted Beef, Bacon, and Cheddar Sandwich",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 41.35,
+            "category": "Beef & buffalo meat",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_lunch_18",
+            "name": "Black Bean Burger Patty",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 41.35,
+            "category": "Beef & buffalo meat",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_lunch_19",
+            "name": "Grilled Cheese Sandwich",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_20",
+            "name": "Shoestring Fries",
+            "station": "Dining Station",
+            "grams": 120,
+            "factor": 0.55,
+            "category": "Potatoes",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_21",
+            "name": "Veggie Toppings",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.5,
+            "category": "Other vegetables",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_22",
+            "name": "Vegan Cheddar Cheese",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_23",
+            "name": "American Cheese",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_24",
+            "name": "Cauliflower Lentil Curry",
+            "station": "Dining Station",
+            "grams": 60,
+            "factor": 1.68,
+            "category": "Beans and pulses (dried)",
+            "group": "plant",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_lunch_25",
+            "name": "Basmati Rice",
+            "station": "Dining Station",
+            "grams": 55,
+            "factor": 2.53,
+            "category": "Rice",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_26",
+            "name": "Roasted Broccoli and Cauliflower",
+            "station": "Dining Station",
+            "grams": 85,
+            "factor": 0.62,
+            "category": "Cabbages and other Brassicas",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_27",
+            "name": "Shrimp and Grits",
+            "station": "Dining Station",
+            "grams": 85,
+            "factor": 21.13,
+            "category": "Crustaceans",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_lunch_28",
+            "name": "Soy Bites",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 1.75,
+            "category": "Soybeans/Tofu",
+            "group": "plant",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_lunch_29",
+            "name": "IP3 Vegan Cheese Pizza",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_30",
+            "name": "IP3 Mediterranean Pizza",
+            "station": "Dining Station",
+            "grams": 115,
+            "factor": 3.35,
+            "category": "Wheat/Rye & Cheese blend",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_31",
+            "name": "IP3 Cheese Pizza",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_32",
+            "name": "IP3 Margherita Pizza",
+            "station": "Dining Station",
+            "grams": 115,
+            "factor": 3.35,
+            "category": "Wheat/Rye & Cheese blend",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_33",
+            "name": "IP3 Pepperoni Pizza",
+            "station": "Dining Station",
+            "grams": 85,
+            "factor": 9.83,
+            "category": "Pork (pig meat)",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_lunch_34",
+            "name": "Moroccan Chickpea Soup",
+            "station": "Dining Station",
+            "grams": 60,
+            "factor": 1.68,
+            "category": "Beans and pulses (dried)",
+            "group": "plant",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_lunch_35",
             "name": "Strawberry Banana Smoothie",
             "station": "Dining Station",
             "grams": 75,
@@ -3866,7 +2835,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_38",
+            "id": "chase_lunch_36",
             "name": "'The Heeler' Blueberry Smoothie",
             "station": "Dining Station",
             "grams": 75,
@@ -3876,7 +2845,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_39",
+            "id": "chase_lunch_37",
             "name": "Sub Roll CDS",
             "station": "Dining Station",
             "grams": 55,
@@ -3886,7 +2855,17 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_40",
+            "id": "chase_lunch_38",
+            "name": "Marble Rye Bread-CDS",
+            "station": "Dining Station",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_39",
             "name": "Spinach Wrap",
             "station": "Dining Station",
             "grams": 90,
@@ -3896,7 +2875,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_41",
+            "id": "chase_lunch_40",
             "name": "Sundried Tomato Wraps",
             "station": "Dining Station",
             "grams": 90,
@@ -3906,7 +2885,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_42",
+            "id": "chase_lunch_41",
             "name": "White Bread",
             "station": "Dining Station",
             "grams": 70,
@@ -3916,7 +2895,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_43",
+            "id": "chase_lunch_42",
             "name": "Whole Wheat Bread",
             "station": "Dining Station",
             "grams": 70,
@@ -3926,7 +2905,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_44",
+            "id": "chase_lunch_43",
             "name": "Chicken Breast",
             "station": "Dining Station",
             "grams": 113,
@@ -3936,7 +2915,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_lunch_45",
+            "id": "chase_lunch_44",
             "name": "Sliced Ham",
             "station": "Dining Station",
             "grams": 85,
@@ -3946,7 +2925,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_lunch_46",
+            "id": "chase_lunch_45",
             "name": "Sliced Roast Beef",
             "station": "Dining Station",
             "grams": 113,
@@ -3956,7 +2935,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_lunch_47",
+            "id": "chase_lunch_46",
             "name": "Sliced Turkey",
             "station": "Dining Station",
             "grams": 113,
@@ -3966,7 +2945,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_lunch_48",
+            "id": "chase_lunch_47",
             "name": "Tuna Salad",
             "station": "Dining Station",
             "grams": 113,
@@ -3976,7 +2955,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_lunch_49",
+            "id": "chase_lunch_48",
             "name": "Chunky Chicken Salad",
             "station": "Dining Station",
             "grams": 113,
@@ -3986,7 +2965,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_lunch_50",
+            "id": "chase_lunch_49",
             "name": "Tomatoes",
             "station": "Dining Station",
             "grams": 90,
@@ -3996,7 +2975,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_51",
+            "id": "chase_lunch_50",
             "name": "Swiss Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -4006,7 +2985,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_52",
+            "id": "chase_lunch_51",
             "name": "Cheddar Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -4016,13 +2995,23 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_53",
+            "id": "chase_lunch_52",
             "name": "Banana Peppers",
             "station": "Dining Station",
             "grams": 110,
             "factor": 0.71,
             "category": "Bananas",
             "group": "fruit",
+            "swap": ""
+          },
+          {
+            "id": "chase_lunch_53",
+            "name": "Vegan American Sliced Cheese",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
             "swap": ""
           },
           {
@@ -4087,6 +3076,26 @@
           },
           {
             "id": "chase_lunch_60",
+            "name": "Diced Chicken",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 4.4,
+            "category": "Poultry",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_lunch_61",
+            "name": "Bacon Pieces",
+            "station": "Dining Station",
+            "grams": 85,
+            "factor": 9.83,
+            "category": "Pork (pig meat)",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_lunch_62",
             "name": "Black Beans",
             "station": "Dining Station",
             "grams": 60,
@@ -4096,7 +3105,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_lunch_61",
+            "id": "chase_lunch_63",
             "name": "Hummus",
             "station": "Dining Station",
             "grams": 60,
@@ -4106,7 +3115,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_lunch_62",
+            "id": "chase_lunch_64",
             "name": "Mushroom",
             "station": "Dining Station",
             "grams": 90,
@@ -4116,7 +3125,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_63",
+            "id": "chase_lunch_65",
             "name": "Grape Tomatoes",
             "station": "Dining Station",
             "grams": 90,
@@ -4126,7 +3135,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_64",
+            "id": "chase_lunch_66",
             "name": "Bob's Red Mill\u00ae Gluten Free Oats",
             "station": "Dining Station",
             "grams": 45,
@@ -4136,7 +3145,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_65",
+            "id": "chase_lunch_67",
             "name": "Bob's Red Mill\u00ae GF Apple & Cinnamon Oats",
             "station": "Dining Station",
             "grams": 45,
@@ -4146,7 +3155,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_66",
+            "id": "chase_lunch_68",
             "name": "Made Good\u00ae Organic Soft Baked Blueberry Oat Bars",
             "station": "Dining Station",
             "grams": 75,
@@ -4156,7 +3165,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_67",
+            "id": "chase_lunch_69",
             "name": "Made Good\u00ae Organic Crunchy Oats and Dark Chocolate Squares",
             "station": "Dining Station",
             "grams": 45,
@@ -4166,7 +3175,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_68",
+            "id": "chase_lunch_70",
             "name": "That's It\u00ae Apple & Mango Fruit Bar",
             "station": "Dining Station",
             "grams": 130,
@@ -4176,7 +3185,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_69",
+            "id": "chase_lunch_71",
             "name": "That's It\u00ae Apple & Cherry Fruit Bar",
             "station": "Dining Station",
             "grams": 130,
@@ -4186,7 +3195,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_70",
+            "id": "chase_lunch_72",
             "name": "That's It\u00ae Apple & Blueberry Fruit Bar",
             "station": "Dining Station",
             "grams": 75,
@@ -4196,7 +3205,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_71",
+            "id": "chase_lunch_73",
             "name": "Wheat Bread Slice",
             "station": "Dining Station",
             "grams": 70,
@@ -4206,7 +3215,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_72",
+            "id": "chase_lunch_74",
             "name": "Multigrain Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -4216,7 +3225,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_73",
+            "id": "chase_lunch_75",
             "name": "Blueberry Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -4226,7 +3235,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_74",
+            "id": "chase_lunch_76",
             "name": "Poppy Seed Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -4236,7 +3245,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_75",
+            "id": "chase_lunch_77",
             "name": "Sesame Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -4246,7 +3255,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_76",
+            "id": "chase_lunch_78",
             "name": "Whole Wheat Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -4256,7 +3265,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_77",
+            "id": "chase_lunch_79",
             "name": "Everything Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -4266,7 +3275,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_78",
+            "id": "chase_lunch_80",
             "name": "French Toast Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -4276,7 +3285,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_79",
+            "id": "chase_lunch_81",
             "name": "Cinnamon Raisin Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -4286,7 +3295,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_80",
+            "id": "chase_lunch_82",
             "name": "Cheddar Jalapeno Bagel",
             "station": "Dining Station",
             "grams": 45,
@@ -4296,7 +3305,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_81",
+            "id": "chase_lunch_83",
             "name": "Plain Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -4306,7 +3315,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_82",
+            "id": "chase_lunch_84",
             "name": "Apple Jacks\u00ae",
             "station": "Dining Station",
             "grams": 130,
@@ -4316,7 +3325,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_83",
+            "id": "chase_lunch_85",
             "name": "Rice Krispies\u00ae",
             "station": "Dining Station",
             "grams": 55,
@@ -4326,7 +3335,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_84",
+            "id": "chase_lunch_86",
             "name": "Cinnamon Toast Crunch\u2122",
             "station": "Dining Station",
             "grams": 70,
@@ -4336,7 +3345,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_85",
+            "id": "chase_lunch_87",
             "name": "Oats and Honey Granola",
             "station": "Dining Station",
             "grams": 45,
@@ -4346,7 +3355,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_86",
+            "id": "chase_lunch_88",
             "name": "Strawberry Preserves",
             "station": "Dining Station",
             "grams": 75,
@@ -4356,7 +3365,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_87",
+            "id": "chase_lunch_89",
             "name": "Raspberry Preserves",
             "station": "Dining Station",
             "grams": 75,
@@ -4366,7 +3375,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_88",
+            "id": "chase_lunch_90",
             "name": "Whole Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -4376,7 +3385,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_lunch_89",
+            "id": "chase_lunch_91",
             "name": "Oatmilk",
             "station": "Dining Station",
             "grams": 245,
@@ -4386,7 +3395,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_lunch_90",
+            "id": "chase_lunch_92",
             "name": "Soymilk",
             "station": "Dining Station",
             "grams": 245,
@@ -4396,7 +3405,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_lunch_91",
+            "id": "chase_lunch_93",
             "name": "Seasonal Apple Cider",
             "station": "Dining Station",
             "grams": 130,
@@ -4406,7 +3415,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_92",
+            "id": "chase_lunch_94",
             "name": "2% Reduced Fat Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -4416,7 +3425,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_lunch_93",
+            "id": "chase_lunch_95",
             "name": "Skim Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -4426,7 +3435,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_lunch_94",
+            "id": "chase_lunch_96",
             "name": "1% Chocolate Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -4436,7 +3445,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_lunch_95",
+            "id": "chase_lunch_97",
             "name": "100% Apple Juice",
             "station": "Dining Station",
             "grams": 130,
@@ -4446,7 +3455,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_96",
+            "id": "chase_lunch_98",
             "name": "100% Orange Juice",
             "station": "Dining Station",
             "grams": 90,
@@ -4456,7 +3465,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_97",
+            "id": "chase_lunch_99",
             "name": "Strawberry Kiwi Juice",
             "station": "Dining Station",
             "grams": 75,
@@ -4466,7 +3475,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_98",
+            "id": "chase_lunch_100",
             "name": "Larry's\u00ae Coffee",
             "station": "Dining Station",
             "grams": 10,
@@ -4476,7 +3485,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_99",
+            "id": "chase_lunch_101",
             "name": "Larry's\u00ae Decaf Coffee",
             "station": "Dining Station",
             "grams": 10,
@@ -4486,7 +3495,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_100",
+            "id": "chase_lunch_102",
             "name": "Sunkist\u00ae Orange",
             "station": "Dining Station",
             "grams": 90,
@@ -4496,7 +3505,7 @@
             "swap": ""
           },
           {
-            "id": "chase_lunch_101",
+            "id": "chase_lunch_103",
             "name": "Gatorade\u00ae Orange",
             "station": "Dining Station",
             "grams": 90,
@@ -4569,17 +3578,27 @@
           },
           {
             "id": "chase_dinner_6",
-            "name": "Roast Beef Sirloin",
+            "name": "Halal Honey BBQ Chicken",
             "station": "Dining Station",
             "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
+            "factor": 4.4,
+            "category": "Poultry",
             "group": "meat",
             "swap": "protein"
           },
           {
             "id": "chase_dinner_7",
-            "name": "Parslied Red Potatoes",
+            "name": "Spicy Roasted Butternut Squash",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.5,
+            "category": "Other vegetables",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_8",
+            "name": "EVOO Mashed Potatoes",
             "station": "Dining Station",
             "grams": 120,
             "factor": 0.55,
@@ -4588,8 +3607,8 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_8",
-            "name": "Roasted Plum Tomatoes",
+            "id": "chase_dinner_9",
+            "name": "Green Beans and Tomatoes",
             "station": "Dining Station",
             "grams": 90,
             "factor": 0.69,
@@ -4598,17 +3617,17 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_9",
-            "name": "Beef Strips",
+            "id": "chase_dinner_10",
+            "name": "Chipotle Lime Chicken",
             "station": "Dining Station",
             "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
+            "factor": 4.4,
+            "category": "Poultry",
             "group": "meat",
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_10",
+            "id": "chase_dinner_11",
             "name": "Power Slaw Mix",
             "station": "Dining Station",
             "grams": 85,
@@ -4618,58 +3637,78 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_11",
-            "name": "Diced Zucchini",
+            "id": "chase_dinner_12",
+            "name": "Roasted Corn and Peppers",
+            "station": "Dining Station",
+            "grams": 100,
+            "factor": 0.55,
+            "category": "Maize (corn)",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_13",
+            "name": "Sliced Zucchini",
             "station": "Dining Station",
             "grams": 90,
             "factor": 0.5,
             "category": "Other vegetables",
             "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "chase_dinner_12",
-            "name": "Eastern Carolina BBQ Pork Butt",
-            "station": "Dining Station",
-            "grams": 85,
-            "factor": 9.83,
-            "category": "Pork (pig meat)",
-            "group": "meat",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_dinner_13",
-            "name": "Macaroni and Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
             "swap": ""
           },
           {
             "id": "chase_dinner_14",
-            "name": "Fresh Collard Greens",
+            "name": "Brown Rice",
             "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
+            "grams": 55,
+            "factor": 2.53,
+            "category": "Rice",
+            "group": "grain",
             "swap": ""
           },
           {
             "id": "chase_dinner_15",
-            "name": "Chicken Cheesesteak",
+            "name": "Chipotle Tomato Marinade-CDS",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.69,
+            "category": "Tomatoes",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_16",
+            "name": "Terriyaki Catfish",
             "station": "Dining Station",
             "grams": 113,
-            "factor": 4.4,
-            "category": "Poultry",
+            "factor": 4.98,
+            "category": "Fish (finfish)",
             "group": "meat",
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_16",
-            "name": "Black Bean Burger Patty",
+            "id": "chase_dinner_17",
+            "name": "Steamed Broccoli",
+            "station": "Dining Station",
+            "grams": 85,
+            "factor": 0.62,
+            "category": "Cabbages and other Brassicas",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_18",
+            "name": "Cilantro Lime Rice",
+            "station": "Dining Station",
+            "grams": 55,
+            "factor": 2.53,
+            "category": "Rice",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_19",
+            "name": "Meatball Sub Sandwich",
             "station": "Dining Station",
             "grams": 113,
             "factor": 41.35,
@@ -4678,17 +3717,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_17",
-            "name": "Twister Fries",
-            "station": "Dining Station",
-            "grams": 120,
-            "factor": 0.55,
-            "category": "Potatoes",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_dinner_18",
+            "id": "chase_dinner_20",
             "name": "Grilled Cheese Sandwich",
             "station": "Dining Station",
             "grams": 45,
@@ -4698,7 +3727,27 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_19",
+            "id": "chase_dinner_21",
+            "name": "Black Bean Burger Patty",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 41.35,
+            "category": "Beef & buffalo meat",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_dinner_22",
+            "name": "Shoestring Fries",
+            "station": "Dining Station",
+            "grams": 120,
+            "factor": 0.55,
+            "category": "Potatoes",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_23",
             "name": "Veggie Toppings",
             "station": "Dining Station",
             "grams": 90,
@@ -4708,17 +3757,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_20",
-            "name": "Vegan American Sliced Cheese",
-            "station": "Dining Station",
-            "grams": 45,
-            "factor": 8.69,
-            "category": "Cheese",
-            "group": "dairy",
-            "swap": ""
-          },
-          {
-            "id": "chase_dinner_21",
+            "id": "chase_dinner_24",
             "name": "American Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -4728,48 +3767,18 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_22",
-            "name": "Maple Soy Glazed Crispy Tofu",
-            "station": "Dining Station",
-            "grams": 113,
-            "factor": 1.75,
-            "category": "Soybeans/Tofu",
-            "group": "plant",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_dinner_23",
-            "name": "Basmati Scallion Rice",
-            "station": "Dining Station",
-            "grams": 55,
-            "factor": 2.53,
-            "category": "Rice",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_dinner_24",
-            "name": "Garlic Ginger Vegetable Medley",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
             "id": "chase_dinner_25",
-            "name": "Peruvian Steak & Sweet Potato Bowl",
+            "name": "Vegan Cheddar Cheese",
             "station": "Dining Station",
-            "grams": 113,
-            "factor": 41.35,
-            "category": "Beef & buffalo meat",
-            "group": "meat",
-            "swap": "protein"
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
           },
           {
             "id": "chase_dinner_26",
-            "name": "Soy Bites",
+            "name": "Buffalo Soy Nuggets",
             "station": "Dining Station",
             "grams": 113,
             "factor": 1.75,
@@ -4779,6 +3788,56 @@
           },
           {
             "id": "chase_dinner_27",
+            "name": "BBQ Soy Nuggets",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 1.75,
+            "category": "Soybeans/Tofu",
+            "group": "plant",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_dinner_28",
+            "name": "Sweet Potato Fries",
+            "station": "Dining Station",
+            "grams": 120,
+            "factor": 0.55,
+            "category": "Potatoes",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_29",
+            "name": "Jalapeno Cabbage Slaw",
+            "station": "Dining Station",
+            "grams": 85,
+            "factor": 0.62,
+            "category": "Cabbages and other Brassicas",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_30",
+            "name": "General Tso Chicken",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 4.4,
+            "category": "Poultry",
+            "group": "meat",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_dinner_31",
+            "name": "Soy Bites",
+            "station": "Dining Station",
+            "grams": 113,
+            "factor": 1.75,
+            "category": "Soybeans/Tofu",
+            "group": "plant",
+            "swap": "protein"
+          },
+          {
+            "id": "chase_dinner_32",
             "name": "IP3 Vegan Cheese Pizza",
             "station": "Dining Station",
             "grams": 45,
@@ -4788,7 +3847,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_28",
+            "id": "chase_dinner_33",
             "name": "IP3 Mediterranean Pizza",
             "station": "Dining Station",
             "grams": 115,
@@ -4798,7 +3857,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_29",
+            "id": "chase_dinner_34",
             "name": "IP3 Cheese Pizza",
             "station": "Dining Station",
             "grams": 45,
@@ -4808,7 +3867,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_30",
+            "id": "chase_dinner_35",
             "name": "IP3 Margherita Pizza",
             "station": "Dining Station",
             "grams": 115,
@@ -4818,7 +3877,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_31",
+            "id": "chase_dinner_36",
             "name": "IP3 Pepperoni Pizza",
             "station": "Dining Station",
             "grams": 85,
@@ -4828,18 +3887,8 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_32",
-            "name": "Pasta Noodles",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_dinner_33",
-            "name": "Vegetable Bean Soup",
+            "id": "chase_dinner_37",
+            "name": "Moroccan Chickpea Soup",
             "station": "Dining Station",
             "grams": 60,
             "factor": 1.68,
@@ -4848,17 +3897,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_34",
-            "name": "Kielbasa and Lentil Soup",
-            "station": "Dining Station",
-            "grams": 60,
-            "factor": 1.68,
-            "category": "Beans and pulses (dried)",
-            "group": "plant",
-            "swap": "protein"
-          },
-          {
-            "id": "chase_dinner_35",
+            "id": "chase_dinner_38",
             "name": "Sub Roll CDS",
             "station": "Dining Station",
             "grams": 55,
@@ -4868,38 +3907,8 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_36",
-            "name": "Spinach Wrap",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "chase_dinner_37",
-            "name": "Sundried Tomato Wraps",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.69,
-            "category": "Tomatoes",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "chase_dinner_38",
-            "name": "White Bread",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
             "id": "chase_dinner_39",
-            "name": "Whole Wheat Bread",
+            "name": "Marble Rye Bread-CDS",
             "station": "Dining Station",
             "grams": 70,
             "factor": 1.52,
@@ -4909,6 +3918,46 @@
           },
           {
             "id": "chase_dinner_40",
+            "name": "Spinach Wrap",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.5,
+            "category": "Other vegetables",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_41",
+            "name": "Sundried Tomato Wraps",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.69,
+            "category": "Tomatoes",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_42",
+            "name": "White Bread",
+            "station": "Dining Station",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_43",
+            "name": "Whole Wheat Bread",
+            "station": "Dining Station",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_44",
             "name": "Chicken Breast",
             "station": "Dining Station",
             "grams": 113,
@@ -4918,7 +3967,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_41",
+            "id": "chase_dinner_45",
             "name": "Sliced Ham",
             "station": "Dining Station",
             "grams": 85,
@@ -4928,7 +3977,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_42",
+            "id": "chase_dinner_46",
             "name": "Sliced Roast Beef",
             "station": "Dining Station",
             "grams": 113,
@@ -4938,7 +3987,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_43",
+            "id": "chase_dinner_47",
             "name": "Sliced Turkey",
             "station": "Dining Station",
             "grams": 113,
@@ -4948,7 +3997,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_44",
+            "id": "chase_dinner_48",
             "name": "Tuna Salad",
             "station": "Dining Station",
             "grams": 113,
@@ -4958,7 +4007,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_45",
+            "id": "chase_dinner_49",
             "name": "Chunky Chicken Salad",
             "station": "Dining Station",
             "grams": 113,
@@ -4968,7 +4017,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_46",
+            "id": "chase_dinner_50",
             "name": "Tomatoes",
             "station": "Dining Station",
             "grams": 90,
@@ -4978,7 +4027,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_47",
+            "id": "chase_dinner_51",
             "name": "Swiss Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -4988,7 +4037,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_48",
+            "id": "chase_dinner_52",
             "name": "Cheddar Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -4998,7 +4047,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_49",
+            "id": "chase_dinner_53",
             "name": "Banana Peppers",
             "station": "Dining Station",
             "grams": 110,
@@ -5008,48 +4057,8 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_50",
-            "name": "Udi's\u00ae Multigrain Bread",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_dinner_51",
-            "name": "Udi's\u00ae White Bread",
-            "station": "Dining Station",
-            "grams": 70,
-            "factor": 1.52,
-            "category": "Wheat/Rye (bread, pasta, baked goods)",
-            "group": "grain",
-            "swap": ""
-          },
-          {
-            "id": "chase_dinner_52",
-            "name": "Baby Spinach",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
-            "id": "chase_dinner_53",
-            "name": "Spring Salad Mix",
-            "station": "Dining Station",
-            "grams": 90,
-            "factor": 0.5,
-            "category": "Other vegetables",
-            "group": "veg",
-            "swap": ""
-          },
-          {
             "id": "chase_dinner_54",
-            "name": "Feta Cheese Crumbles",
+            "name": "Vegan American Sliced Cheese",
             "station": "Dining Station",
             "grams": 45,
             "factor": 8.69,
@@ -5059,6 +4068,56 @@
           },
           {
             "id": "chase_dinner_55",
+            "name": "Udi's\u00ae Multigrain Bread",
+            "station": "Dining Station",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_56",
+            "name": "Udi's\u00ae White Bread",
+            "station": "Dining Station",
+            "grams": 70,
+            "factor": 1.52,
+            "category": "Wheat/Rye (bread, pasta, baked goods)",
+            "group": "grain",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_57",
+            "name": "Baby Spinach",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.5,
+            "category": "Other vegetables",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_58",
+            "name": "Spring Salad Mix",
+            "station": "Dining Station",
+            "grams": 90,
+            "factor": 0.5,
+            "category": "Other vegetables",
+            "group": "veg",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_59",
+            "name": "Feta Cheese Crumbles",
+            "station": "Dining Station",
+            "grams": 45,
+            "factor": 8.69,
+            "category": "Cheese",
+            "group": "dairy",
+            "swap": ""
+          },
+          {
+            "id": "chase_dinner_60",
             "name": "Tofu",
             "station": "Dining Station",
             "grams": 113,
@@ -5068,7 +4127,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_56",
+            "id": "chase_dinner_61",
             "name": "Diced Chicken",
             "station": "Dining Station",
             "grams": 113,
@@ -5078,7 +4137,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_57",
+            "id": "chase_dinner_62",
             "name": "Bacon Pieces",
             "station": "Dining Station",
             "grams": 85,
@@ -5088,7 +4147,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_58",
+            "id": "chase_dinner_63",
             "name": "Black Beans",
             "station": "Dining Station",
             "grams": 60,
@@ -5098,7 +4157,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_59",
+            "id": "chase_dinner_64",
             "name": "Hummus",
             "station": "Dining Station",
             "grams": 60,
@@ -5108,7 +4167,7 @@
             "swap": "protein"
           },
           {
-            "id": "chase_dinner_60",
+            "id": "chase_dinner_65",
             "name": "Shredded Cheddar Cheese",
             "station": "Dining Station",
             "grams": 45,
@@ -5118,7 +4177,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_61",
+            "id": "chase_dinner_66",
             "name": "Mushroom",
             "station": "Dining Station",
             "grams": 90,
@@ -5128,7 +4187,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_62",
+            "id": "chase_dinner_67",
             "name": "Grape Tomatoes",
             "station": "Dining Station",
             "grams": 90,
@@ -5138,7 +4197,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_63",
+            "id": "chase_dinner_68",
             "name": "Bob's Red Mill\u00ae Gluten Free Oats",
             "station": "Dining Station",
             "grams": 45,
@@ -5148,7 +4207,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_64",
+            "id": "chase_dinner_69",
             "name": "Bob's Red Mill\u00ae GF Apple & Cinnamon Oats",
             "station": "Dining Station",
             "grams": 45,
@@ -5158,7 +4217,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_65",
+            "id": "chase_dinner_70",
             "name": "Made Good\u00ae Organic Soft Baked Blueberry Oat Bars",
             "station": "Dining Station",
             "grams": 75,
@@ -5168,7 +4227,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_66",
+            "id": "chase_dinner_71",
             "name": "Made Good\u00ae Organic Crunchy Oats and Dark Chocolate Squares",
             "station": "Dining Station",
             "grams": 45,
@@ -5178,7 +4237,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_67",
+            "id": "chase_dinner_72",
             "name": "That's It\u00ae Apple & Mango Fruit Bar",
             "station": "Dining Station",
             "grams": 130,
@@ -5188,7 +4247,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_68",
+            "id": "chase_dinner_73",
             "name": "That's It\u00ae Apple & Cherry Fruit Bar",
             "station": "Dining Station",
             "grams": 130,
@@ -5198,7 +4257,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_69",
+            "id": "chase_dinner_74",
             "name": "That's It\u00ae Apple & Blueberry Fruit Bar",
             "station": "Dining Station",
             "grams": 75,
@@ -5208,7 +4267,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_70",
+            "id": "chase_dinner_75",
             "name": "Wheat Bread Slice",
             "station": "Dining Station",
             "grams": 70,
@@ -5218,7 +4277,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_71",
+            "id": "chase_dinner_76",
             "name": "Multigrain Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -5228,7 +4287,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_72",
+            "id": "chase_dinner_77",
             "name": "Blueberry Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -5238,7 +4297,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_73",
+            "id": "chase_dinner_78",
             "name": "Poppy Seed Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -5248,7 +4307,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_74",
+            "id": "chase_dinner_79",
             "name": "Sesame Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -5258,7 +4317,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_75",
+            "id": "chase_dinner_80",
             "name": "Whole Wheat Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -5268,7 +4327,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_76",
+            "id": "chase_dinner_81",
             "name": "Everything Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -5278,7 +4337,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_77",
+            "id": "chase_dinner_82",
             "name": "French Toast Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -5288,7 +4347,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_78",
+            "id": "chase_dinner_83",
             "name": "Cinnamon Raisin Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -5298,7 +4357,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_79",
+            "id": "chase_dinner_84",
             "name": "Cheddar Jalapeno Bagel",
             "station": "Dining Station",
             "grams": 45,
@@ -5308,7 +4367,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_80",
+            "id": "chase_dinner_85",
             "name": "Plain Bagel",
             "station": "Dining Station",
             "grams": 70,
@@ -5318,7 +4377,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_81",
+            "id": "chase_dinner_86",
             "name": "Apple Jacks\u00ae",
             "station": "Dining Station",
             "grams": 130,
@@ -5328,7 +4387,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_82",
+            "id": "chase_dinner_87",
             "name": "Rice Krispies\u00ae",
             "station": "Dining Station",
             "grams": 55,
@@ -5338,7 +4397,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_83",
+            "id": "chase_dinner_88",
             "name": "Cinnamon Toast Crunch\u2122",
             "station": "Dining Station",
             "grams": 70,
@@ -5348,7 +4407,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_84",
+            "id": "chase_dinner_89",
             "name": "Oats and Honey Granola",
             "station": "Dining Station",
             "grams": 45,
@@ -5358,7 +4417,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_85",
+            "id": "chase_dinner_90",
             "name": "Strawberry Preserves",
             "station": "Dining Station",
             "grams": 75,
@@ -5368,7 +4427,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_86",
+            "id": "chase_dinner_91",
             "name": "Raspberry Preserves",
             "station": "Dining Station",
             "grams": 75,
@@ -5378,7 +4437,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_87",
+            "id": "chase_dinner_92",
             "name": "Whole Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -5388,7 +4447,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_dinner_88",
+            "id": "chase_dinner_93",
             "name": "Oatmilk",
             "station": "Dining Station",
             "grams": 245,
@@ -5398,7 +4457,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_dinner_89",
+            "id": "chase_dinner_94",
             "name": "Soymilk",
             "station": "Dining Station",
             "grams": 245,
@@ -5408,7 +4467,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_dinner_90",
+            "id": "chase_dinner_95",
             "name": "Seasonal Apple Cider",
             "station": "Dining Station",
             "grams": 130,
@@ -5418,7 +4477,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_91",
+            "id": "chase_dinner_96",
             "name": "2% Reduced Fat Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -5428,7 +4487,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_dinner_92",
+            "id": "chase_dinner_97",
             "name": "Skim Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -5438,7 +4497,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_dinner_93",
+            "id": "chase_dinner_98",
             "name": "1% Chocolate Milk",
             "station": "Dining Station",
             "grams": 245,
@@ -5448,7 +4507,7 @@
             "swap": "milk"
           },
           {
-            "id": "chase_dinner_94",
+            "id": "chase_dinner_99",
             "name": "100% Apple Juice",
             "station": "Dining Station",
             "grams": 130,
@@ -5458,7 +4517,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_95",
+            "id": "chase_dinner_100",
             "name": "100% Orange Juice",
             "station": "Dining Station",
             "grams": 90,
@@ -5468,7 +4527,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_96",
+            "id": "chase_dinner_101",
             "name": "Strawberry Kiwi Juice",
             "station": "Dining Station",
             "grams": 75,
@@ -5478,7 +4537,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_97",
+            "id": "chase_dinner_102",
             "name": "Larry's\u00ae Coffee",
             "station": "Dining Station",
             "grams": 10,
@@ -5488,7 +4547,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_98",
+            "id": "chase_dinner_103",
             "name": "Larry's\u00ae Decaf Coffee",
             "station": "Dining Station",
             "grams": 10,
@@ -5498,7 +4557,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_99",
+            "id": "chase_dinner_104",
             "name": "Sunkist\u00ae Orange",
             "station": "Dining Station",
             "grams": 90,
@@ -5508,7 +4567,7 @@
             "swap": ""
           },
           {
-            "id": "chase_dinner_100",
+            "id": "chase_dinner_105",
             "name": "Gatorade\u00ae Orange",
             "station": "Dining Station",
             "grams": 90,
